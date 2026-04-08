@@ -1,0 +1,9 @@
+{
+  "/(auth)/sign-in/page": "app/(auth)/sign-in/page.js",
+  "/api/chat/route": "app/api/chat/route.js",
+  "/(dashboard)/dashboard/page": "app/(dashboard)/dashboard/page.js",
+  "/(dashboard)/ai-coach/page": "app/(dashboard)/ai-coach/page.js",
+  "/(dashboard)/meal-log/page": "app/(dashboard)/meal-log/page.js",
+  "/(dashboard)/progress/page": "app/(dashboard)/progress/page.js",
+  "/(dashboard)/recipes/page": "app/(dashboard)/recipes/page.js"
+}
